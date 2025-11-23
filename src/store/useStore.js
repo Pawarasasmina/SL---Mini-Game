@@ -33,6 +33,16 @@ const useStore = create(
         reflexTest: 0,
         memoryMatch: 0,
         game2048: 0,
+        reactionTime: 0,
+        colorBlitz: 0,
+        speedTyping: 0,
+        aimTrainer: 0,
+        brainDice: 0,
+        shapeMemory: 0,
+        whackAMole: 0,
+        fallingBall: 0,
+        emojiMatch: 0,
+        pathFinder: 0,
       },
 
       // Update high score for a specific game

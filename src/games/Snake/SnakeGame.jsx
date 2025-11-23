@@ -145,24 +145,24 @@ const SnakeGame = () => {
     <div className="flex flex-col items-center space-y-6">
       {/* Score Display */}
       <div className="flex flex-wrap justify-center gap-4 w-full">
-        <div className="glass px-6 py-3 rounded-lg border border-neon-green/30 flex-1 min-w-[150px]">
-          <div className="text-gray-400 text-sm">Score</div>
-          <div className="text-2xl font-bold text-neon-green">{score}</div>
+        <div className="px-6 py-3 rounded-lg border border-green-500/30 bg-white dark:bg-gray-900 flex-1 min-w-[150px]">
+          <div className="text-gray-500 dark:text-gray-400 text-sm">Score</div>
+          <div className="text-2xl font-bold text-green-500">{score}</div>
         </div>
-        <div className="glass px-6 py-3 rounded-lg border border-neon-blue/30 flex-1 min-w-[150px]">
-          <div className="text-gray-400 text-sm">High Score</div>
-          <div className="text-2xl font-bold text-neon-blue">{highScore}</div>
+        <div className="px-6 py-3 rounded-lg border border-primary/30 bg-white dark:bg-gray-900 flex-1 min-w-[150px]">
+          <div className="text-gray-500 dark:text-gray-400 text-sm">High Score</div>
+          <div className="text-2xl font-bold text-primary">{highScore}</div>
         </div>
-        <div className="glass px-6 py-3 rounded-lg border border-neon-purple/30 flex-1 min-w-[150px]">
-          <div className="text-gray-400 text-sm">Length</div>
-          <div className="text-2xl font-bold text-neon-purple">{snake.length}</div>
+        <div className="px-6 py-3 rounded-lg border border-accent/30 bg-white dark:bg-gray-900 flex-1 min-w-[150px]">
+          <div className="text-gray-500 dark:text-gray-400 text-sm">Length</div>
+          <div className="text-2xl font-bold text-accent">{snake.length}</div>
         </div>
       </div>
 
       {/* Game Board */}
       <div className="relative">
         <div
-          className="relative bg-gray-900/50 border-4 border-neon-green/30 rounded-lg overflow-hidden shadow-neon-green"
+          className="relative bg-gray-100 dark:bg-gray-900 border-4 border-green-500/30 rounded-lg overflow-hidden"
           style={{
             width: GRID_SIZE * CELL_SIZE,
             height: GRID_SIZE * CELL_SIZE
@@ -171,8 +171,8 @@ const SnakeGame = () => {
           {/* Grid lines */}
           <div className="absolute inset-0" style={{
             backgroundImage: `
-              linear-gradient(rgba(0,255,0,0.05) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(0,255,0,0.05) 1px, transparent 1px)
+              linear-gradient(rgba(34, 197, 94, 0.1) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(34, 197, 94, 0.1) 1px, transparent 1px)
             `,
             backgroundSize: `${CELL_SIZE}px ${CELL_SIZE}px`
           }} />
@@ -185,8 +185,8 @@ const SnakeGame = () => {
               animate={{ scale: 1 }}
               className={`absolute rounded-sm ${
                 index === 0 
-                  ? 'bg-gradient-to-br from-neon-green to-green-400 shadow-neon-green' 
-                  : 'bg-neon-green/80'
+                  ? 'bg-gradient-to-br from-green-500 to-green-600 shadow-lg shadow-green-500/50' 
+                  : 'bg-green-500'
               }`}
               style={{
                 left: segment.x * CELL_SIZE + 2,
@@ -248,7 +248,7 @@ const SnakeGame = () => {
                     <motion.p
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
-                      className="text-neon-green font-bold"
+                      className="text-green-500 font-bold"
                     >
                       🎉 New High Score! 🎉
                     </motion.p>
@@ -275,7 +275,7 @@ const SnakeGame = () => {
                   >
                     🐍
                   </motion.div>
-                  <h3 className="text-2xl font-bold text-neon-green">Ready to Play?</h3>
+                  <h3 className="text-2xl font-bold text-green-500">Ready to Play?</h3>
                   <p className="text-gray-400">Use arrow keys or WASD</p>
                 </div>
               </motion.div>
@@ -291,7 +291,7 @@ const SnakeGame = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={startGame}
-            className="glass px-8 py-4 rounded-lg border-2 border-neon-green hover:border-neon-green/50 bg-neon-green/20 font-bold text-neon-green shadow-neon-green transition-all"
+            className="px-8 py-4 rounded-lg border-2 border-green-500 hover:border-green-600 bg-green-500/10 hover:bg-green-500/20 font-bold text-green-500 transition-all"
           >
             {gameOver ? '🔄 Play Again' : '▶️ Start Game'}
           </motion.button>
@@ -300,7 +300,7 @@ const SnakeGame = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={togglePause}
-            className="glass px-8 py-4 rounded-lg border-2 border-neon-blue hover:border-neon-blue/50 bg-neon-blue/20 font-bold text-neon-blue shadow-neon-blue transition-all"
+            className="px-8 py-4 rounded-lg border-2 border-primary hover:border-primary/80 bg-primary/10 hover:bg-primary/20 font-bold text-primary transition-all"
           >
             ⏸️ Pause
           </motion.button>
@@ -318,7 +318,7 @@ const SnakeGame = () => {
               setDirection({ x: 0, y: -1 });
             }
           }}
-          className="glass p-4 rounded-lg border border-neon-green/30"
+          className="p-4 rounded-lg border border-green-500/30 bg-white dark:bg-gray-900"
         >
           ⬆️
         </motion.button>
@@ -331,7 +331,7 @@ const SnakeGame = () => {
               setDirection({ x: -1, y: 0 });
             }
           }}
-          className="glass p-4 rounded-lg border border-neon-green/30"
+          className="p-4 rounded-lg border border-green-500/30 bg-white dark:bg-gray-900"
         >
           ⬅️
         </motion.button>
@@ -344,7 +344,7 @@ const SnakeGame = () => {
               setDirection({ x: 1, y: 0 });
             }
           }}
-          className="glass p-4 rounded-lg border border-neon-green/30"
+          className="p-4 rounded-lg border border-green-500/30 bg-white dark:bg-gray-900"
         >
           ➡️
         </motion.button>
@@ -357,7 +357,7 @@ const SnakeGame = () => {
               setDirection({ x: 0, y: 1 });
             }
           }}
-          className="glass p-4 rounded-lg border border-neon-green/30"
+          className="p-4 rounded-lg border border-green-500/30 bg-white dark:bg-gray-900"
         >
           ⬇️
         </motion.button>

@@ -8,6 +8,16 @@ import FlappyBirdGame from '../games/FlappyBird/FlappyBirdGame';
 import ReflexTest from '../games/ReflexTest/ReflexTest';
 import MemoryMatch from '../games/MemoryMatch/MemoryMatch';
 import Game2048 from '../games/Game2048/Game2048';
+import ReactionTimeGame from '../games/ReactionTime/ReactionTimeGame';
+import ColorBlitzGame from '../games/ColorBlitz/ColorBlitzGame';
+import SpeedTypingGame from '../games/SpeedTyping/SpeedTypingGame';
+import AimTrainerGame from '../games/AimTrainer/AimTrainerGame';
+import BrainDiceGame from '../games/BrainDice/BrainDiceGame';
+import ShapeMemoryGame from '../games/ShapeMemory/ShapeMemoryGame';
+import WhackAMoleGame from '../games/WhackAMole/WhackAMoleGame';
+import FallingBallGame from '../games/FallingBall/FallingBallGame';
+import EmojiMatchGame from '../games/EmojiMatch/EmojiMatchGame';
+import PathFinderGame from '../games/PathFinder/PathFinderGame';
 import soundManager from '../utils/sounds';
 
 /**
@@ -21,6 +31,16 @@ const gameComponents = {
   reflexTest: ReflexTest,
   memoryMatch: MemoryMatch,
   game2048: Game2048,
+  reactionTime: ReactionTimeGame,
+  colorBlitz: ColorBlitzGame,
+  speedTyping: SpeedTypingGame,
+  aimTrainer: AimTrainerGame,
+  brainDice: BrainDiceGame,
+  shapeMemory: ShapeMemoryGame,
+  whackAMole: WhackAMoleGame,
+  fallingBall: FallingBallGame,
+  emojiMatch: EmojiMatchGame,
+  pathFinder: PathFinderGame,
 };
 
 const gameInfo = {
@@ -48,6 +68,56 @@ const gameInfo = {
     title: '2048 Game',
     instructions: 'Use arrow keys to slide tiles. Combine matching numbers to reach 2048!',
     controls: ['⬆️⬇️⬅️➡️ Arrow keys', '📱 Mobile: Swipe']
+  },
+  reactionTime: {
+    title: 'Reaction vs Time',
+    instructions: 'Wait for the screen to turn green, then click as fast as you can!',
+    controls: ['🖱️ Click when green', '⚡ Track your fastest time']
+  },
+  colorBlitz: {
+    title: 'Color Blitz Challenge',
+    instructions: 'Does the word match the color? Click Correct or Wrong as fast as possible!',
+    controls: ['✓ Correct button', '✗ Wrong button']
+  },
+  speedTyping: {
+    title: 'Speed Typing Race',
+    instructions: 'Type the displayed text as quickly and accurately as possible!',
+    controls: ['⌨️ Type the text', '📊 Track WPM & accuracy']
+  },
+  aimTrainer: {
+    title: 'Aim Trainer',
+    instructions: 'Click the red targets before they disappear. Smaller targets = more points!',
+    controls: ['🎯 Click targets', '⚡ Fast reflexes needed']
+  },
+  brainDice: {
+    title: 'Brain Dice Match',
+    instructions: 'Predict if the next dice will be Higher, Lower, or Equal!',
+    controls: ['⬆️ Higher', '⬇️ Lower', '= Equal']
+  },
+  shapeMemory: {
+    title: 'Shape Memory Flash',
+    instructions: 'Memorize the sequence of shapes and colors, then recall them in order!',
+    controls: ['👁️ Memorize sequence', '🖱️ Click shapes in order']
+  },
+  whackAMole: {
+    title: 'Whack-a-Mole',
+    instructions: 'Click the moles before they disappear back into their holes!',
+    controls: ['🔨 Click moles', '⚡ Quick reflexes']
+  },
+  fallingBall: {
+    title: 'Falling Ball Dodge',
+    instructions: 'Use arrow keys or A/D to dodge falling obstacles!',
+    controls: ['⬅️➡️ Arrow keys or A/D', '🎯 Dodge obstacles']
+  },
+  emojiMatch: {
+    title: 'Emoji Match Sprint',
+    instructions: 'Find and click all matching emojis in the grid as fast as you can!',
+    controls: ['🖱️ Click matching emojis', '⏱️ Beat the clock']
+  },
+  pathFinder: {
+    title: 'Path Finder Maze',
+    instructions: 'Drag from start (green) to end (red) without touching the walls!',
+    controls: ['🖱️ Click & drag', '🎨 Glow trail effect']
   }
 };
 

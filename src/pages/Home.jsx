@@ -47,6 +47,86 @@ const games = [
     icon: '🎯',
     color: 'pink',
     difficulty: 'Medium'
+  },
+  {
+    id: 'reactionTime',
+    title: 'Reaction vs Time',
+    description: 'Screen flashes colors - click when green! Test your lightning-fast reflexes.',
+    icon: '🎨',
+    color: 'blue',
+    difficulty: 'Easy'
+  },
+  {
+    id: 'colorBlitz',
+    title: 'Color Blitz Challenge',
+    description: 'Match color names with text colors. The Stroop effect will challenge you!',
+    icon: '🌈',
+    color: 'purple',
+    difficulty: 'Medium'
+  },
+  {
+    id: 'speedTyping',
+    title: 'Speed Typing Race',
+    description: 'Type sentences as fast as possible. Track your WPM and accuracy!',
+    icon: '⌨️',
+    color: 'green',
+    difficulty: 'Easy'
+  },
+  {
+    id: 'aimTrainer',
+    title: 'Aim Trainer',
+    description: 'FPS-style target practice. Click targets before they disappear!',
+    icon: '🎯',
+    color: 'orange',
+    difficulty: 'Medium'
+  },
+  {
+    id: 'brainDice',
+    title: 'Brain Dice Match',
+    description: 'Predict dice rolls - Higher, Lower, or Equal. Build epic streaks!',
+    icon: '🎲',
+    color: 'blue',
+    difficulty: 'Easy'
+  },
+  {
+    id: 'shapeMemory',
+    title: 'Shape Memory Flash',
+    description: 'Memorize shape sequences and recall them. Progressive difficulty levels!',
+    icon: '🔷',
+    color: 'purple',
+    difficulty: 'Hard'
+  },
+  {
+    id: 'whackAMole',
+    title: 'Whack-a-Mole',
+    description: 'Modern mole-whacking with smooth animations. Fast reflexes required!',
+    icon: '🔨',
+    color: 'green',
+    difficulty: 'Easy'
+  },
+  {
+    id: 'fallingBall',
+    title: 'Falling Ball Dodge',
+    description: 'Control a ball and dodge falling obstacles. Survive as long as you can!',
+    icon: '⚽',
+    color: 'orange',
+    difficulty: 'Medium'
+  },
+  {
+    id: 'emojiMatch',
+    title: 'Emoji Match Sprint',
+    description: 'Find matching emojis in a grid against the clock. Build streaks!',
+    icon: '😀',
+    color: 'pink',
+    difficulty: 'Easy'
+  },
+  {
+    id: 'pathFinder',
+    title: 'Path Finder Maze',
+    description: 'Draw from start to end without touching walls. Glow trail effects!',
+    icon: '🧭',
+    color: 'blue',
+    difficulty: 'Hard'
   }
 ];
 
